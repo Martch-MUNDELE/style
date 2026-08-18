@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "mode": "clone",
+  "project": "style",
+  "source_project": "black-deew",
+  "created_at": "2026-08-11T19:02:28.052Z",
+  "supabase_mode": "new",
+  "git_local": true,
+  "github": "new",
+  "vercel": "new",
+  "supabase": "new"
+}
